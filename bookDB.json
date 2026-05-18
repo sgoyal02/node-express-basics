@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Fiction",
+    "isAvailable": true
+  },
+  {
+    "id": "2",
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "isAvailable": false
+  },
+  {
+    "id": "1779113195130",
+    "title": "hidden in plain sight",
+    "author": "Jeff archer",
+    "isAvailable": true,
+    "genre": "Mystery"
+  },
+  {
+    "id": "1779113299594",
+    "title": "Book 1",
+    "author": "Auth 1",
+    "isAvailable": true,
+    "genre": "-"
+  }
+]
