@@ -1,0 +1,2 @@
+init log
+log1 next
